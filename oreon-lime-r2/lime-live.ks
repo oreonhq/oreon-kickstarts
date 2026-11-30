@@ -11,13 +11,13 @@ lang en_US.UTF-8
 firewall --enabled --service=mdns
 
 # Repos
-url --url="https://download.copr.fedorainfracloud.org/results/brandonlester/oreon-lime-r2/centos-stream-9-$basearch/"
+url --url="https://packages.redhat.com/api/pulp-content/public-copr/brandonlester/oreon-lime-r2/centos-stream-9-x86_64/"
 repo --name="base" --baseurl=https://repo.almalinux.org/almalinux/9/BaseOS/x86_64/os/ --excludepkgs="almalinux-release, almalinux-repos, almalinux-logos, firefox"
 repo --name="appstream" --baseurl=https://repo.almalinux.org/almalinux/9/AppStream/x86_64/os/ --excludepkgs="firefox, anaconda"
 repo --name="crb" --baseurl=https://repo.almalinux.org/almalinux/9/CRB/x86_64/os/ --excludepkgs="firefox"
 repo --name="extras" --baseurl=https://repo.almalinux.org/almalinux/9/extras/x86_64/os/ --excludepkgs="firefox"
 repo --name="epel" --baseurl=https://dl.fedoraproject.org/pub/epel/9/Everything/$basearch/
-repo --name="oreon-copr" --baseurl=https://download.copr.fedorainfracloud.org/results/brandonlester/oreon-lime-r2/centos-stream-9-$basearch/
+repo --name="oreon-copr" --baseurl=https://packages.redhat.com/api/pulp-content/public-copr/brandonlester/oreon-lime-r2/centos-stream-9-x86_64/
 repo --name="RPM-Fusion-Free" --baseurl=http://download1.rpmfusion.org/free/el/updates/9/$basearch/
 repo --name="RPM-Fusion-NonFree" --baseurl=http://download1.rpmfusion.org/nonfree/el/updates/9/$basearch/
 
