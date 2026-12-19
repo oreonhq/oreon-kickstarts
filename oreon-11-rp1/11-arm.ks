@@ -15,9 +15,8 @@ timezone US/Eastern
 network  --bootproto=dhcp --device=link --activate
 
 # Oreon repos (primary)
-url --url="https://repo-us.oreonhq.com/oreon-11-rp1/testing/aarch64"
-repo --name="oreon" --baseurl=https://repo-us.oreonhq.com/oreon-11-rp1/testing/aarch64
-# repo --name="oreon-stt" --baseurl=https://repo-us.oreonhq.com/oreon-11-rp1/kernel-7.2.4/aarch64
+url --url="https://repo-us.oreonhq.com/oreon-11-rp1/stable/aarch64"
+repo --name="oreon" --baseurl=https://repo-us.oreonhq.com/oreon-11-rp1/stable/aarch64
 
 firewall --enabled --service=mdns
 selinux --enforcing
@@ -108,14 +107,12 @@ linux-firmware
 oreon-release
 oreon-repos
 oreon-plasmaconfig
-centrio-installer
--fedora-logos
--fedora-release
 oreon-logos
 openssl
 efitools
 
 # Oreon Features
+centrio-installer
 oreon-system-manager
 root-protection
 oreon-defense
@@ -167,7 +164,7 @@ plasma-systemmonitor
 ark
 libGLES
 lspci
-gparted
+# gparted
 
 # Minimal KDE Plasma
 plasma-desktop
