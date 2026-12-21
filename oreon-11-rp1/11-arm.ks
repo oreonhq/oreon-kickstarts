@@ -153,12 +153,9 @@ sudo
 dracut-live
 dracut-config-generic
 livesys-scripts
-grub2-pc-modules
-shim-x64
-grub2-efi-x64
-grub2-efi-x64-cdboot
-grub2-efi-x64-modules
-grub2-tools-efi
+shim-aa64
+grub2-efi-aa64
+grub2-efi-aa64-cdboot
 grub2
 efibootmgr
 rsync
