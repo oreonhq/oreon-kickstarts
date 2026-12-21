@@ -20,7 +20,7 @@ repo --name="oreon" --baseurl=https://repo-us.oreonhq.com/oreon-11-rp1/stable/x8
 
 firewall --enabled --service=mdns
 selinux --enforcing
-services --disabled="sshd" --enabled="NetworkManager"
+services --disabled="sshd,systemd-networkd,systemd-networkd-wait-online" --enabled="NetworkManager"
 bootloader --location=none --append="rd.live.image quiet rhgb rd.driver.pre=nouveau"
 zerombr
 clearpart --all --initlabel
@@ -113,6 +113,10 @@ efitools
 
 # Oreon Features
 centrio-installer
+python3-bytesize
+dosfstools
+xfsprogs
+cryptsetup
 oreon-system-manager
 root-protection
 oreon-defense
@@ -123,6 +127,17 @@ bash
 coreutils
 glibc
 systemd
+authselect
+libpwquality
+policycoreutils
+selinux-policy
+selinux-policy-targeted
+rpm-plugin-selinux
+dejavu-fonts
+liberation-fonts
+fonts-noto
+fonts-hack-ttf
+fonts-noto-emoji-ttf
 NetworkManager
 NetworkManager-wifi
 iwlwifi-mvm-firmware
@@ -162,16 +177,22 @@ libdrm
 qt6-qtwayland
 xorg-x11-drv-nouveau
 alsa-sof-firmware
+alsa-ucm
+alsa-topology
 kwrite
 plasma-systemmonitor
 ark
 libGLES
 lspci
-# gparted - remove temporarily (this is not packaged yet)
+gparted
+kinfocenter
+glibc-all-langpacks
 
 # Minimal KDE Plasma
 plasma-desktop
 plasma-workspace
+polkit-kde
+plasma-integration
 kwin
 plasma-login-manager
 kde-settings-plasmalogin
@@ -183,6 +204,13 @@ plasma-systemsettings
 plasma-discover
 plasma-nm
 plasma-setup
+qqc2-desktop-style
+kded
+kactivitymanagerd
+kscreen
+powerdevil
+plasma-pa
+xdg-desktop-portal-kde
 
 # Removals
 -kde-connect
