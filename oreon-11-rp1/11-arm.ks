@@ -209,6 +209,7 @@ powerdevil
 plasma-pa
 xdg-desktop-portal-kde
 xdg-desktop-portal-gtk
+spectacle
 
 # Removals
 -kde-connect
