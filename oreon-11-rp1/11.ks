@@ -211,6 +211,7 @@ kscreen
 powerdevil
 plasma-pa
 xdg-desktop-portal-kde
+xdg-desktop-portal-gtk
 
 # Removals
 -kde-connect
