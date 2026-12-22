@@ -215,6 +215,7 @@ xdg-desktop-portal-gtk
 spectacle
 kde-cli-tools
 xdg-utils
+fprintd
 
 # Removals
 -kde-connect
