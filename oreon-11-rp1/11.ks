@@ -213,6 +213,8 @@ plasma-pa
 xdg-desktop-portal-kde
 xdg-desktop-portal-gtk
 spectacle
+kde-cli-tools
+xdg-utils
 
 # Removals
 -kde-connect
