@@ -216,6 +216,7 @@ spectacle
 kde-cli-tools
 xdg-utils
 fprintd
+vlc
 
 # Removals
 -kde-connect
