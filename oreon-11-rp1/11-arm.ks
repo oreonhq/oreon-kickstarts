@@ -184,6 +184,12 @@ lspci
 gparted
 kinfocenter
 glibc-all-langpacks
+bluez
+bluedevil
+zip
+unzip
+zram-generator-defaults
+kwallet-pam
 
 # Minimal KDE Plasma
 plasma-desktop
