@@ -223,6 +223,7 @@ kde-cli-tools
 xdg-utils
 fprintd
 vlc
+breeze-gtk-config
 
 # Removals
 -kde-connect
